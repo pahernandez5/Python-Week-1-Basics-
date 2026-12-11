@@ -21,3 +21,15 @@ age = 21
 # print("My age is " + str(age) )
 print (f'My age is {age}') # f string
 # type conversion is when we convert one type to another 
+# boolean types
+# true or false 
+sunnyOutside = True  #/orFalse
+classInSession = True  #/orFalse
+prompt1 = input("Is class in session?")
+prompt2 = input("Is it sunny outside?")
+print(f'class is in session {classInSession}')
+print(f'sunny outside {sunnyOutside}')
+# float input 
+prompt = input("What is the price of Bulls tickets?")
+bullsTickets = 300.00
+print(f'The price of Bulls tickets is {bullsTickets}')
